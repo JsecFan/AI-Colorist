@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# 环境变量 (包含 API Key，绝对不要提交！)
+.env
+
+# 上传的临时文件
+backend/temp_uploads/
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+
+# 测试样本图片（体积大，不纳入版本控制）
+samples/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志
+*.log
